@@ -1,0 +1,8 @@
+name="Kali Linux"
+groups="/Labs"
+ostype="Debian_64"
+UUID="7ce614f5-6e37-4d48-8d40-dc671b2e15f4"
+CfgFile="/home/user/VirtualBox VMs/Kali Linux/Kali Linux.vbox"
+memory=4096
+cpus=2
+VMState="poweroff"

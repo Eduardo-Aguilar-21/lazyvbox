@@ -1,0 +1,4 @@
+name="Broken VM"
+UUID="55555555-2222-3333-4444-555555555555"
+VMState="inaccessible"
+accessError="Could not open the medium"

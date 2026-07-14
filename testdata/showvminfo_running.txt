@@ -1,0 +1,11 @@
+name="PlusStorage"
+groups="/Servers"
+ostype="Ubuntu_64"
+UUID="2b2ed50c-9281-458a-82ee-86c3f6b9ac40"
+CfgFile="/home/user/VirtualBox VMs/PlusStorage/PlusStorage.vbox"
+memory=8192
+cpus=4
+firmware="EFI"
+VMState="running"
+VMStateChangeTime="2026-07-14T18:15:10.000000000"
+custom="value=with=equals"

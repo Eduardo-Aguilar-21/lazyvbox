@@ -1,0 +1,6 @@
+name="Windows Server"
+ostype="Windows2012_64"
+UUID="33333333-2222-3333-4444-555555555555"
+memory=6144
+cpus=4
+VMState="paused"

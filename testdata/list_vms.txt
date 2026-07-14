@@ -1,0 +1,3 @@
+"PlusStorage" {2b2ed50c-9281-458a-82ee-86c3f6b9ac40}
+"Kali Linux" {7ce614f5-6e37-4d48-8d40-dc671b2e15f4}
+"Name with \"quotes\"" {11111111-2222-3333-4444-555555555555}

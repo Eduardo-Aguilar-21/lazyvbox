@@ -1,0 +1,6 @@
+name="Ubuntu Lab"
+ostype="Ubuntu_64"
+UUID="44444444-2222-3333-4444-555555555555"
+memory=2048
+cpus=2
+VMState="saved"
